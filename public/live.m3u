@@ -14,6 +14,8 @@ http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5%2B.png" group-title="央视频道",CCTV5+
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png" group-title="央视频道",CCTV6
+https://live.eac-news.com/CCTV/streams/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png" group-title="央视频道",CCTV6
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV7.png" group-title="央视频道",CCTV7
 http://74.91.26.218:82/live/cctv7hd.m3u8
@@ -140,7 +142,7 @@ https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel" tvg-name="HarbinComprehensiveNewsChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HarbinComprehensiveNewsChannel.png" group-title="黑龙江",HarbinComprehensiveNewsChannel
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-id="HarbinMovieChannel" tvg-name="HarbinMovieChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HarbinMovieChannel.png" group-title="黑龙江",HarbinMovieChannel
-https://stream.hrbtv.net/yspd/playlist.m3u8
+http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="JiangsuCityChannel" tvg-name="JiangsuCityChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/JiangsuCityChannel.png" group-title="江苏",JiangsuCityChannel
 http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS
 #EXTINF:-1 tvg-id="JiangsuEducationalChannel" tvg-name="JiangsuEducationalChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/JiangsuEducationalChannel.png" group-title="江苏",JiangsuEducationalChannel
@@ -433,8 +435,6 @@ http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 #EXTINF:-1 tvg-id="TDMEntertainment" tvg-name="TDMEntertainment" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TDMEntertainment.png" group-title="其他频道",TDMEntertainment
 https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
-#EXTINF:-1 tvg-id="TDMInformation" tvg-name="TDMInformation" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TDMInformation.png" group-title="其他频道",TDMInformation
-https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 #EXTINF:-1 tvg-id="TDMOuMun" tvg-name="TDMOuMun" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TDMOuMun.png" group-title="其他频道",TDMOuMun
 http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 #EXTINF:-1 tvg-id="TDMSports" tvg-name="TDMSports" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TDMSports.png" group-title="其他频道",TDMSports

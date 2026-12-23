@@ -6,6 +6,7 @@ CCTV4,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist
 CCTV4,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 CCTV4,http://74.91.26.218:82/live/cctv4hd.m3u8
 CCTV5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+CCTV6,https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 CCTV6,http://69.30.245.50/live/cctv6.m3u8
 CCTV7,http://74.91.26.218:82/live/cctv7hd.m3u8
 CCTV8,http://192.151.150.154/live/cctv8k.m3u8
@@ -73,7 +74,7 @@ JilinRuralChannel,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92
 YanbianCineseComprehensiveChannel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 黑龙江,#genre#
 HarbinComprehensiveNewsChannel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
-HarbinMovieChannel,https://stream.hrbtv.net/yspd/playlist.m3u8
+HarbinMovieChannel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 江苏,#genre#
 JiangsuCityChannel,http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS
 JiangsuEducationalChannel,http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8
@@ -235,7 +236,6 @@ SJTV,http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 SipingTV,http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 TDM-MacauSatellite,https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 TDMEntertainment,https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
-TDMInformation,https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 TDMOuMun,http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 TDMSports,https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 TTV,http://162.19.247.76:22222/live/taishi/index.m3u8
