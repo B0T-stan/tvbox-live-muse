@@ -1,0 +1,51 @@
+name: 每日凌晨更新直播源
+on:
+  schedule:
+    # GitHub cron 用 UTC:16:05 UTC = 北京时间次日 00:05
+    - cron: "5 16 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: update-live
+  cancel-in-progress: false
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 构建(抓上游/分类排序/测速/同步EPG)
+        env:
+          BASE_URL: ${{ vars.BASE_URL }}
+        run: |
+          if [ -n "$BASE_URL" ]; then
+            python3 src/build.py --base-url "$BASE_URL"
+          else
+            python3 src/build.py
+          fi
+      - name: 提交更新后的 public/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public
+          git diff --cached --quiet || git commit -m "chore: 每日更新直播源 $(date -u +%F)"
+          git push
+      # 可选:同步发布到 Cloudflare Pages。
+      # 在仓库 Secrets 里填 CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID,
+      # Variables 里填 CF_PAGES_PROJECT 后自动启用;不填则跳过。
+      - name: 确保 Pages 项目存在(不存在才新建,不动已有项目)
+        if: ${{ vars.CF_PAGES_PROJECT != '' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@3 pages project create "${{ vars.CF_PAGES_PROJECT }}" --production-branch main || echo "项目已存在,跳过创建"
+      - name: 发布到 Cloudflare Pages(可选)
+        if: ${{ vars.CF_PAGES_PROJECT != '' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public --project-name=${{ vars.CF_PAGES_PROJECT }} --branch=main
