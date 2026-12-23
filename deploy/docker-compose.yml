@@ -1,0 +1,12 @@
+# 服务器部署:nginx 托管 public/,宿主机 cron/systemd timer 定时构建。
+# 用法:把域名解析到服务器,改下面 server_name,配好 HTTPS 后 docker compose up -d
+services:
+  web:
+    image: nginx:alpine
+    container_name: tvbox-live
+    restart: unless-stopped
+    ports:
+      - "8080:80"          # 前面再套你现有的反代/HTTPS,或改成 80
+    volumes:
+      - ../public:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
