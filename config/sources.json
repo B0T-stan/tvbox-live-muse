@@ -1,0 +1,67 @@
+{
+  "base_url": "https://iptv.466665.xyz",
+  "blacklist_keywords": [
+    "广告",
+    "购物广告",
+    "测试卡",
+    "博彩",
+    "棋牌"
+  ],
+  "drop_ipv6": false,
+  "epg_sources": [
+    {
+      "enabled": true,
+      "name": "epg-pw-cn",
+      "url": "https://epg.pw/xmltv/epg_CN.xml"
+    }
+  ],
+  "logo": {
+    "mode": "upstream",
+    "note": "mode=upstream 时台标直接引上游模板;sync_to_self=true 时构建时把台标下载到 public/logo/ 并改引自己域名(服务器部署推荐,GitHub Actions 首次会慢一些)。",
+    "sync_to_self": false,
+    "upstream_template": "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
+  },
+  "max_lines_per_channel": 4,
+  "probe": {
+    "concurrency": 24,
+    "enabled": true,
+    "mode": "soft",
+    "note": "soft=探测失败不直接删台(海外节点测不准大陆速度); strict=只保留探测通过的线路。建议在大陆或香港服务器上用 strict,在 GitHub Actions 上用 soft。",
+    "timeout_seconds": 6
+  },
+  "site_name": "我的电视直播",
+  "sources": [
+    {
+      "enabled": true,
+      "name": "iptv-org-cn",
+      "note": "iptv-org 按国家整理的公开列表。启用任何上游前请确认其授权范围,只接入你有权使用的直播源。",
+      "priority": 80,
+      "type": "m3u",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+    },
+    {
+      "enabled": false,
+      "name": "iptv-org-zho",
+      "note": "中文频道补充,含港澳台及海外华语台;与 cn 版重叠较多,默认关闭,需要更全时打开。",
+      "priority": 60,
+      "type": "m3u",
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u"
+    },
+    {
+      "enabled": false,
+      "name": "my-authorized-source-1",
+      "note": "把你自己有权使用的源(运营商/官方/自建)填在这里,m3u 或 TVBox txt 均可,priority 越大越优先。",
+      "priority": 100,
+      "type": "auto",
+      "url": "https://example.com/your-authorized-playlist.m3u"
+    },
+    {
+      "enabled": false,
+      "name": "my-authorized-source-2",
+      "note": "第二个自备源,格式自动识别。",
+      "priority": 90,
+      "type": "auto",
+      "url": "https://example.com/your-authorized-playlist.txt"
+    }
+  ]
+}
