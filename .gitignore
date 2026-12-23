@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.DS_Store
+# public/ 是构建产物,但要提交进仓库给 Pages/Actions 用,不要忽略
