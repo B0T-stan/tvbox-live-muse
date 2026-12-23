@@ -1,8 +1,8 @@
 name: 每日凌晨更新直播源
 on:
   schedule:
-    # GitHub cron 用 UTC:16:05 UTC = 北京时间次日 00:05
-    - cron: "5 16 * * *"
+    # GitHub cron 用 UTC:19:30 UTC = 北京时间次日 03:30
+    - cron: "30 19 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
