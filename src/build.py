@@ -289,7 +289,7 @@ def merge(streams, cfg):
     for s in streams:
         if not s.name or any(k in s.name for k in blacklist):
             continue
-        if not re.match(r"(https?|rtmps?|rtsp)://", s.url):
+        if not re.match(r"https?://", s.url):  # TVBox 对 rtmp/rtsp 支持差,直接丢弃
             continue
         if cfg.get("drop_ipv6") and "[" in s.url:
             continue
@@ -460,7 +460,7 @@ def main():
     ap.add_argument("--out", default=str(ROOT / "public"))
     ap.add_argument("--base-url")
     ap.add_argument("--no-probe", action="store_true")
-    ap.add_argument("--probe-mode", choices=["soft", "strict"])
+    ap.add_argument("--probe-mode", choices=["soft", "balanced", "strict"])
     ap.add_argument("--sync-logos", action="store_true")
     ap.add_argument("--fixture", help="offline playlist file for testing")
     args = ap.parse_args()
@@ -510,6 +510,10 @@ def main():
         probe_stats.update({"mode": mode, "checked": len(uniq), "ok": ok})
         if mode == "strict":
             streams = [s for s in streams if s.probe_ok]
+        elif mode == "balanced":
+            ok_names = {s.name for s in streams if s.probe_ok}
+            streams = [s for s in streams
+                       if s.probe_ok or s.name not in ok_names]
     else:
         for s in streams:
             s.score = base_score(s)
