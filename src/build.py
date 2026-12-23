@@ -78,6 +78,43 @@ for _prov, _cities in {
 for _prov in PROVINCES:
     PLACE_TO_PROVINCE.setdefault(_prov, _prov)
 
+# iptv-org 等上游常用英文台名:卫视改中文名(对齐 EPG/台标),地方台按拼音前缀归省份
+EN_SATELLITE = {
+    "AnhuiTV": "安徽卫视", "BeijingSatelliteTV": "北京卫视",
+    "BingtuanSatelliteTV": "兵团卫视", "ChongqingTV": "重庆卫视",
+    "DragonTV": "东方卫视", "GansuTV": "甘肃卫视",
+    "GuangdongSatelliteTV": "广东卫视", "GuangxiSatelliteTV": "广西卫视",
+    "GuizhouTV": "贵州卫视", "HainanTV": "海南卫视", "HebeiTV": "河北卫视",
+    "HeilongjiangTV": "黑龙江卫视", "HenanTV": "河南卫视",
+    "HubeiTV": "湖北卫视", "HunanTV": "湖南卫视",
+    "JiangsuSatelliteTV": "江苏卫视", "JiangxiTV": "江西卫视",
+    "JilinSatelliteTV": "吉林卫视", "LiaoningTV": "辽宁卫视",
+    "NeiMonggolTV": "内蒙古卫视", "NingxiaSatelliteChannel": "宁夏卫视",
+    "QinghaiTV": "青海卫视", "ShandongSatelliteTV": "山东卫视",
+    "ShaanxiTV": "陕西卫视", "ShanxiTV": "山西卫视",
+    "ShenzhenSatelliteTV": "深圳卫视", "SichuanSatelliteTV": "四川卫视",
+    "SoutheastTV": "东南卫视", "TianjinTV": "天津卫视",
+    "XinjiangTV1": "新疆卫视", "XizangTVChinese": "西藏卫视",
+    "YanbianSatelliteTV": "延边卫视", "YunnanSatelliteTV": "云南卫视",
+    "ZhejiangSatelliteTV": "浙江卫视",
+}
+EN_PLACE_TO_PROVINCE = {
+    "Beijing": "北京", "Tianjin": "天津", "Hebei": "河北", "Shanxi": "山西",
+    "NeiMonggol": "内蒙古", "InnerMongolia": "内蒙古", "Liaoning": "辽宁",
+    "Jilin": "吉林", "Heilongjiang": "黑龙江", "Shanghai": "上海",
+    "Jiangsu": "江苏", "Zhejiang": "浙江", "Anhui": "安徽", "Fujian": "福建",
+    "Jiangxi": "江西", "Shandong": "山东", "Henan": "河南", "Hubei": "湖北",
+    "Hunan": "湖南", "Guangdong": "广东", "Guangxi": "广西", "Hainan": "海南",
+    "Chongqing": "重庆", "Sichuan": "四川", "Guizhou": "贵州", "Yunnan": "云南",
+    "Xizang": "西藏", "Tibet": "西藏", "Shaanxi": "陕西", "Gansu": "甘肃",
+    "Qinghai": "青海", "Ningxia": "宁夏", "Xinjiang": "新疆",
+    "Changsha": "湖南", "Hangzhou": "浙江", "Guangzhou": "广东",
+    "Shenzhen": "广东", "Harbin": "黑龙江", "Nanchang": "江西",
+    "Qingdao": "山东", "Xiamen": "福建", "Xian": "陕西", "Xi'an": "陕西",
+    "Dongguan": "广东", "Chaozhou": "广东", "Lanzhou": "甘肃",
+    "Yanbian": "吉林", "Kangba": "西藏", "Bingtuan": "新疆",
+}
+
 
 @dataclass
 class Stream:
@@ -111,7 +148,7 @@ def normalize_channel(raw: str) -> str:
         return f"CETV{m.group(1)}"
     if name.upper().startswith("CGTN"):
         return "CGTN" + re.sub(r"(?i)^CGTN[-_ ]?", "", name)
-    return ALIASES.get(name, name)
+    return EN_SATELLITE.get(name, ALIASES.get(name, name))
 
 
 def classify(name: str, hint: str = "") -> str:
@@ -127,6 +164,9 @@ def classify(name: str, hint: str = "") -> str:
     for place in sorted(PLACE_TO_PROVINCE, key=len, reverse=True):
         if place in name:
             return PLACE_TO_PROVINCE[place]
+    for place in sorted(EN_PLACE_TO_PROVINCE, key=len, reverse=True):
+        if name.startswith(place):
+            return EN_PLACE_TO_PROVINCE[place]
     if any(k in (hint or "") for k in ("港澳台", "香港", "台湾", "国际", "海外")):
         return "其他地区"
     return "其他频道"
