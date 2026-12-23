@@ -21,12 +21,12 @@
     "sync_to_self": false,
     "upstream_template": "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
   },
-  "max_lines_per_channel": 4,
+  "max_lines_per_channel": 6,
   "probe": {
     "concurrency": 24,
     "enabled": true,
-    "mode": "soft",
-    "note": "soft=探测失败不直接删台(海外节点测不准大陆速度); strict=只保留探测通过的线路。建议在大陆或香港服务器上用 strict,在 GitHub Actions 上用 soft。",
+    "mode": "balanced",
+    "note": "balanced=频道有探测通过的线路时删掉失败线路,全失败的频道保留最优一条;strict=只保留通过;soft=只排序不删。",
     "timeout_seconds": 6
   },
   "site_name": "我的电视直播",
@@ -40,7 +40,7 @@
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "name": "iptv-org-zho",
       "note": "中文频道补充,含港澳台及海外华语台;与 cn 版重叠较多,默认关闭,需要更全时打开。",
       "priority": 60,
