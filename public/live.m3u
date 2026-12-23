@@ -1,20 +1,20 @@
 #EXTM3U x-tvg-url="https://iptv.466665.xyz/epg.xml.gz"
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png" group-title="央视频道",CCTV1
 http://74.91.26.218:82/live/cctv1hd.m3u8
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png" group-title="央视频道",CCTV1
-http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png" group-title="央视频道",CCTV2
 http://74.91.26.218:82/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV3.png" group-title="央视频道",CCTV3
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="央视频道",CCTV4
-http://198.204.240.250:82/live/cctv4k.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="央视频道",CCTV4
+https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="央视频道",CCTV4
+http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5%2B.png" group-title="央视频道",CCTV5+
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png" group-title="央视频道",CCTV6
 http://69.30.245.50/live/cctv6.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png" group-title="央视频道",CCTV6
-https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV7.png" group-title="央视频道",CCTV7
 http://74.91.26.218:82/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8.png" group-title="央视频道",CCTV8
@@ -31,8 +31,6 @@ http://74.91.26.218:82/live/cctv11hd.m3u8
 http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV13.png" group-title="央视频道",CCTV13
 http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV13.png" group-title="央视频道",CCTV13
-http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV14.png" group-title="央视频道",CCTV14
 http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV15.png" group-title="央视频道",CCTV15
@@ -47,6 +45,10 @@ http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
 #EXTINF:-1 tvg-id="CETV3" tvg-name="CETV3" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV3.png" group-title="央视频道",CETV3
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CGTN.png" group-title="央视频道",CGTN
+https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="CGTNGlobalBiz" tvg-name="CGTNGlobalBiz" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CGTNGlobalBiz.png" group-title="央视频道",CGTNGlobalBiz
+https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 #EXTINF:-1 tvg-id="CCTV+1" tvg-name="CCTV+1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV%2B1.png" group-title="央视频道",CCTV+1
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV+2" tvg-name="CCTV+2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV%2B2.png" group-title="央视频道",CCTV+2
@@ -151,16 +153,8 @@ http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG
 http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY
 #EXTINF:-1 tvg-id="JiangsuVarietyChannel" tvg-name="JiangsuVarietyChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/JiangsuVarietyChannel.png" group-title="江苏",JiangsuVarietyChannel
 http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY
-#EXTINF:-1 tvg-id="ZhejiangChildren'sChannel" tvg-name="ZhejiangChildren'sChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ZhejiangChildren%27sChannel.png" group-title="浙江",ZhejiangChildren'sChannel
-rtmp://splay-qukan.cztv.com/live/1792055184232041?auth_key=1886663369-8067bfcb3c684fe98dc7e8ab4b018582-0-3adb461e15e39f56e7a75b9b7f80377d
-#EXTINF:-1 tvg-id="ZhejiangEconomicChannel" tvg-name="ZhejiangEconomicChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ZhejiangEconomicChannel.png" group-title="浙江",ZhejiangEconomicChannel
-rtmp://splay-qukan.cztv.com/live/1792060094123056?auth_key=1886668326-379148691825438db322fe5c1545be6b-0-ae4e25174445c06889d2da4cf99c48af
-#EXTINF:-1 tvg-id="ZhejiangEducationTechnologyChannel" tvg-name="ZhejiangEducationTechnologyChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ZhejiangEducationTechnologyChannel.png" group-title="浙江",ZhejiangEducationTechnologyChannel
-rtmp://splay-qukan.cztv.com/live/1792059848292249?auth_key=1886667907-3d9b01248b784f0dad521e451a627376-0-810b24f67775043e86a4337d9660392c
 #EXTINF:-1 tvg-id="ZhejiangInternationalChannel" tvg-name="ZhejiangInternationalChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ZhejiangInternationalChannel.png" group-title="浙江",ZhejiangInternationalChannel
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
-#EXTINF:-1 tvg-id="ZhejiangMinshengLeisure" tvg-name="ZhejiangMinshengLeisure" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ZhejiangMinshengLeisure.png" group-title="浙江",ZhejiangMinshengLeisure
-rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790
 #EXTINF:-1 tvg-id="FujianChildren'sChannel" tvg-name="FujianChildren'sChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/FujianChildren%27sChannel.png" group-title="福建",FujianChildren'sChannel
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="FujianComprehensiveChannel" tvg-name="FujianComprehensiveChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/FujianComprehensiveChannel.png" group-title="福建",FujianComprehensiveChannel
@@ -211,6 +205,8 @@ http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel" tvg-name="DongguanComprehensiveNewsChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DongguanComprehensiveNewsChannel.png" group-title="广东",DongguanComprehensiveNewsChannel
 http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
+#EXTINF:-1 tvg-id="GuangdongTVAmerica" tvg-name="GuangdongTVAmerica" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/GuangdongTVAmerica.png" group-title="广东",GuangdongTVAmerica
+https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
 #EXTINF:-1 tvg-id="GuangzhouTV" tvg-name="GuangzhouTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/GuangzhouTV.png" group-title="广东",GuangzhouTV
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 tvg-id="GuangxiVariety&TravelChannel" tvg-name="GuangxiVariety&TravelChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/GuangxiVariety%26TravelChannel.png" group-title="广西",GuangxiVariety&TravelChannel
@@ -239,6 +235,10 @@ http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="TVBRICSChinese" tvg-name="TVBRICSChinese" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBRICSChinese.png" group-title="其他地区",TVBRICSChinese
 https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBS-Asia" tvg-name="TVBS-Asia" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBS-Asia.png" group-title="其他地区",TVBS-Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBSNews" tvg-name="TVBSNews" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBSNews.png" group-title="其他地区",TVBSNews
+http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="ABNChina" tvg-name="ABNChina" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ABNChina.png" group-title="其他频道",ABNChina
 https://mediaserver.abnvideos.com/streams/abnchina.m3u8
 #EXTINF:-1 tvg-id="AndoTV" tvg-name="AndoTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/AndoTV.png" group-title="其他频道",AndoTV
@@ -249,10 +249,20 @@ https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_a
 https://hplayer1.juyun.tv/camera/154379194.m3u8
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel" tvg-name="BRTVKakuChildrensChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BRTVKakuChildrensChannel.png" group-title="其他频道",BRTVKakuChildrensChannel
 http://221.120.140.115:8000/play/a01f
+#EXTINF:-1 tvg-id="BSTV" tvg-name="BSTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BSTV.png" group-title="其他频道",BSTV
+http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
+#EXTINF:-1 tvg-id="BabyFirst" tvg-name="BabyFirst" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BabyFirst.png" group-title="其他频道",BabyFirst
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-id="BaichengTV" tvg-name="BaichengTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BaichengTV.png" group-title="其他频道",BaichengTV
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-id="BeautifulLifeTV" tvg-name="BeautifulLifeTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BeautifulLifeTV.png" group-title="其他频道",BeautifulLifeTV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="BeritaRTM" tvg-name="BeritaRTM" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BeritaRTM.png" group-title="其他频道",BeritaRTM
+https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
 #EXTINF:-1 tvg-id="BreadTV" tvg-name="BreadTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BreadTV.png" group-title="其他频道",BreadTV
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
+#EXTINF:-1 tvg-id="CGNTVChinese" tvg-name="CGNTVChinese" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CGNTVChinese.png" group-title="其他频道",CGNTVChinese
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 tvg-id="CHCAction" tvg-name="CHCAction" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHCAction.png" group-title="其他频道",CHCAction
 http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
 #EXTINF:-1 tvg-id="CHCHomeTheater" tvg-name="CHCHomeTheater" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHCHomeTheater.png" group-title="其他频道",CHCHomeTheater
@@ -261,10 +271,26 @@ http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/inde
 http://125.210.152.18:9090/live/FXZL_750.m3u8
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel" tvg-name="CNDFilmMiddleSchoolChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CNDFilmMiddleSchoolChannel.png" group-title="其他频道",CNDFilmMiddleSchoolChannel
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
+#EXTINF:-1 tvg-id="CTSNews" tvg-name="CTSNews" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CTSNews.png" group-title="其他频道",CTSNews
+http://seb.sason.top/sc/hsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="CTiVariety" tvg-name="CTiVariety" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CTiVariety.png" group-title="其他频道",CTiVariety
+http://23.237.10.66:16372
+#EXTINF:-1 tvg-id="CelestialMovies" tvg-name="CelestialMovies" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CelestialMovies.png" group-title="其他频道",CelestialMovies
+http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel8" tvg-name="Channel8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/Channel8.png" group-title="其他频道",Channel8
+https://cdn.qd.je/163189/ch8
+#EXTINF:-1 tvg-id="ChannelU" tvg-name="ChannelU" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ChannelU.png" group-title="其他频道",ChannelU
+https://cdn.qd.je/163189/chu
 #EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel" tvg-name="ChifengComprehensiveNewsChanel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ChifengComprehensiveNewsChanel.png" group-title="其他频道",ChifengComprehensiveNewsChanel
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:-1 tvg-id="ChinaTravel" tvg-name="ChinaTravel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ChinaTravel.png" group-title="其他频道",ChinaTravel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 tvg-id="ChinaWeatherChannel" tvg-name="ChinaWeatherChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ChinaWeatherChannel.png" group-title="其他频道",ChinaWeatherChannel
 http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8
+#EXTINF:-1 tvg-id="ChinaenVivo" tvg-name="ChinaenVivo" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ChinaenVivo.png" group-title="其他频道",ChinaenVivo
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
+#EXTINF:-1 tvg-id="ChineMerveille" tvg-name="ChineMerveille" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ChineMerveille.png" group-title="其他频道",ChineMerveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel" tvg-name="ChuxiongNewsChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ChuxiongNewsChannel.png" group-title="其他频道",ChuxiongNewsChannel
 http://hwapi.yntv.net/ew265l/848y54.m3u8
 #EXTINF:-1 tvg-id="ChuzhouNewsChannel" tvg-name="ChuzhouNewsChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ChuzhouNewsChannel.png" group-title="其他频道",ChuzhouNewsChannel
@@ -273,16 +299,54 @@ http://live.cztv.cc:85/live/xwpd.m3u8
 http://live.cztv.cc:85/live/ggpd.m3u8
 #EXTINF:-1 tvg-id="ChuzhouScience&EducationChannel" tvg-name="ChuzhouScience&EducationChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ChuzhouScience%26EducationChannel.png" group-title="其他频道",ChuzhouScience&EducationChannel
 http://live.cztv.cc:85/live/sjpd.m3u8
+#EXTINF:-1 tvg-id="Close-UpChina" tvg-name="Close-UpChina" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/Close-UpChina.png" group-title="其他频道",Close-UpChina
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
+#EXTINF:-1 tvg-id="CreaTVChannel15" tvg-name="CreaTVChannel15" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CreaTVChannel15.png" group-title="其他频道",CreaTVChannel15
+https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="DAAITV" tvg-name="DAAITV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DAAITV.png" group-title="其他频道",DAAITV
+https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
+#EXTINF:-1 tvg-id="DHA" tvg-name="DHA" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DHA.png" group-title="其他频道",DHA
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+#EXTINF:-1 tvg-id="DaAi1" tvg-name="DaAi1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DaAi1.png" group-title="其他频道",DaAi1
+https://pulltv1.wanfudaluye.com/live/tv1.m3u8
+#EXTINF:-1 tvg-id="DaAi2" tvg-name="DaAi2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DaAi2.png" group-title="其他频道",DaAi2
+https://pulltv2.wanfudaluye.com/live/tv2.m3u8
+#EXTINF:-1 tvg-id="DiscoveringChina" tvg-name="DiscoveringChina" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DiscoveringChina.png" group-title="其他频道",DiscoveringChina
+https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannelSoutheastAsia" tvg-name="DiscoveryChannelSoutheastAsia" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DiscoveryChannelSoutheastAsia.png" group-title="其他频道",DiscoveryChannelSoutheastAsia
+http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-id="DocumentaryHumanitiesChannel" tvg-name="DocumentaryHumanitiesChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DocumentaryHumanitiesChannel.png" group-title="其他频道",DocumentaryHumanitiesChannel
 http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 #EXTINF:-1 tvg-id="DragonTVInternational" tvg-name="DragonTVInternational" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DragonTVInternational.png" group-title="其他频道",DragonTVInternational
 https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 #EXTINF:-1 tvg-id="DunhuangTV" tvg-name="DunhuangTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/DunhuangTV.png" group-title="其他频道",DunhuangTV
 http://117.156.28.119/270000001111/1110000028/index.m3u8
+#EXTINF:-1 tvg-id="EBCFinancialNews" tvg-name="EBCFinancialNews" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/EBCFinancialNews.png" group-title="其他频道",EBCFinancialNews
+http://seb.sason.top/sc/dscjxw_fhd.m3u8
+#EXTINF:-1 tvg-id="EBCForeignMovie" tvg-name="EBCForeignMovie" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/EBCForeignMovie.png" group-title="其他频道",EBCForeignMovie
+http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="EBCNews" tvg-name="EBCNews" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/EBCNews.png" group-title="其他频道",EBCNews
+http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="FTV" tvg-name="FTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/FTV.png" group-title="其他频道",FTV
+http://seb.sason.top/ptv/ftv.php?id=ms
+#EXTINF:-1 tvg-id="FTVOne" tvg-name="FTVOne" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/FTVOne.png" group-title="其他频道",FTVOne
+http://seb.sason.top/ptv/ftv.php?id=dy
+#EXTINF:-1 tvg-id="FTVTaiwan" tvg-name="FTVTaiwan" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/FTVTaiwan.png" group-title="其他频道",FTVTaiwan
+http://seb.sason.top/ptv/ftv.php?id=tw
 #EXTINF:-1 tvg-id="FengshangShoppingChannel" tvg-name="FengshangShoppingChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/FengshangShoppingChannel.png" group-title="其他频道",FengshangShoppingChannel
 http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
+#EXTINF:-1 tvg-id="GodStandsKidsClubTVChinese" tvg-name="GodStandsKidsClubTVChinese" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/GodStandsKidsClubTVChinese.png" group-title="其他频道",GodStandsKidsClubTVChinese
+https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
+#EXTINF:-1 tvg-id="GodStandsTVChinese" tvg-name="GodStandsTVChinese" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/GodStandsTVChinese.png" group-title="其他频道",GodStandsTVChinese
+https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8
 #EXTINF:-1 tvg-id="GoldenEagleCartoon" tvg-name="GoldenEagleCartoon" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/GoldenEagleCartoon.png" group-title="其他频道",GoldenEagleCartoon
 http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
+#EXTINF:-1 tvg-id="Good2" tvg-name="Good2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/Good2.png" group-title="其他频道",Good2
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-id="GoodTV" tvg-name="GoodTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/GoodTV.png" group-title="其他频道",GoodTV
+https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-id="HakkaTV" tvg-name="HakkaTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HakkaTV.png" group-title="其他频道",HakkaTV
+https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 #EXTINF:-1 tvg-id="HebiNewsChannel" tvg-name="HebiNewsChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HebiNewsChannel.png" group-title="其他频道",HebiNewsChannel
 http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
 #EXTINF:-1 tvg-id="HezhengTV" tvg-name="HezhengTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HezhengTV.png" group-title="其他频道",HezhengTV
@@ -291,12 +355,54 @@ http://117.156.28.119/270000001111/1110000149/index.m3u8
 http://117.156.28.119/270000001111/1110000146/index.m3u8
 #EXTINF:-1 tvg-id="HomePlus" tvg-name="HomePlus" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HomePlus.png" group-title="其他频道",HomePlus
 https://homeplushls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel" tvg-name="HongKongInternationalBusinessChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HongKongInternationalBusinessChannel.png" group-title="其他频道",HongKongInternationalBusinessChannel
+https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
+#EXTINF:-1 tvg-id="IndigenousTV" tvg-name="IndigenousTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/IndigenousTV.png" group-title="其他频道",IndigenousTV
+http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Jade" tvg-name="Jade" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/Jade.png" group-title="其他频道",Jade
+http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 #EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel" tvg-name="JingmenComprehensiveNewsChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/JingmenComprehensiveNewsChannel.png" group-title="其他频道",JingmenComprehensiveNewsChannel
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-id="JiuquanTVNewsComprehensiveChannel" tvg-name="JiuquanTVNewsComprehensiveChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/JiuquanTVNewsComprehensiveChannel.png" group-title="其他频道",JiuquanTVNewsComprehensiveChannel
 http://117.156.28.119/270000001111/1110000001/index.m3u8
+#EXTINF:-1 tvg-id="KIX" tvg-name="KIX" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/KIX.png" group-title="其他频道",KIX
+https://freem3u.xyz/api/live/play.m3u8?vid=9901
+#EXTINF:-1 tvg-id="LLBNTVChinese" tvg-name="LLBNTVChinese" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/LLBNTVChinese.png" group-title="其他频道",LLBNTVChinese
+https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8
 #EXTINF:-1 tvg-id="LiangshanTV" tvg-name="LiangshanTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/LiangshanTV.png" group-title="其他频道",LiangshanTV
 http://118.122.2.29:9999/hls/47/index.m3u8
+#EXTINF:-1 tvg-id="LotusTV" tvg-name="LotusTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/LotusTV.png" group-title="其他频道",LotusTV
+https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
+#EXTINF:-1 tvg-id="LoveNature" tvg-name="LoveNature" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/LoveNature.png" group-title="其他频道",LoveNature
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+#EXTINF:-1 tvg-id="LoveNature" tvg-name="LoveNature" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/LoveNature.png" group-title="其他频道",LoveNature
+https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
+#EXTINF:-1 tvg-id="LuxeTV" tvg-name="LuxeTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/LuxeTV.png" group-title="其他频道",LuxeTV
+http://103.154.3.101:5001/live/1736.m3u8
+#EXTINF:-1 tvg-id="MeiAhMovieChannel" tvg-name="MeiAhMovieChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/MeiAhMovieChannel.png" group-title="其他频道",MeiAhMovieChannel
+http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
+#EXTINF:-1 tvg-id="NTDTV" tvg-name="NTDTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NTDTV.png" group-title="其他频道",NTDTV
+https://ntd02.akamaized.net/HD-NY/index.m3u8
+#EXTINF:-1 tvg-id="NTDTVAsia-Pacific" tvg-name="NTDTVAsia-Pacific" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NTDTVAsia-Pacific.png" group-title="其他频道",NTDTVAsia-Pacific
+https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVCanada" tvg-name="NTDTVCanada" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NTDTVCanada.png" group-title="其他频道",NTDTVCanada
+https://live.ntdtv.com/mllive860/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVCanadaWest" tvg-name="NTDTVCanadaWest" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NTDTVCanadaWest.png" group-title="其他频道",NTDTVCanadaWest
+https://live.ntdtv.com/cwlive220/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVChina" tvg-name="NTDTVChina" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NTDTVChina.png" group-title="其他频道",NTDTVChina
+https://live.ntdtv.com/cnlive900/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVWest" tvg-name="NTDTVWest" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NTDTVWest.png" group-title="其他频道",NTDTVWest
+https://ntd02.akamaized.net/HD-LA/index.m3u8
+#EXTINF:-1 tvg-id="Okey" tvg-name="Okey" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/Okey.png" group-title="其他频道",Okey
+https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
+#EXTINF:-1 tvg-id="PTS3" tvg-name="PTS3" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/PTS3.png" group-title="其他频道",PTS3
+http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="PeaceTVChinese" tvg-name="PeaceTVChinese" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/PeaceTVChinese.png" group-title="其他频道",PeaceTVChinese
+https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel" tvg-name="PhoenixChineseChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/PhoenixChineseChannel.png" group-title="其他频道",PhoenixChineseChannel
+http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel" tvg-name="PhoenixInfoNewsChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/PhoenixInfoNewsChannel.png" group-title="其他频道",PhoenixInfoNewsChannel
+http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
 #EXTINF:-1 tvg-id="PingxiangTVNewsChannel" tvg-name="PingxiangTVNewsChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/PingxiangTVNewsChannel.png" group-title="其他频道",PingxiangTVNewsChannel
 http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv1stream.m3u8
 #EXTINF:-1 tvg-id="QTV-1" tvg-name="QTV-1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/QTV-1.png" group-title="其他频道",QTV-1
@@ -311,16 +417,50 @@ http://119.166.53.110:85/tsfile/live/1004_1.m3u8?authid=0&key=txiptv&playlive=1
 http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 #EXTINF:-1 tvg-id="QTV-6" tvg-name="QTV-6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/QTV-6.png" group-title="其他频道",QTV-6
 http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 tvg-id="QianjiangChannel" tvg-name="QianjiangChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/QianjiangChannel.png" group-title="其他频道",QianjiangChannel
-rtmp://splay-qukan.cztv.com/live/1792059352668052?auth_key=1886667371-a351173879224e5fbbb4412bf9f96eff-0-de13c2186941a507a27a3438213d2169
-#EXTINF:-1 tvg-id="ShuozhouNewsComprehensiveChannel" tvg-name="ShuozhouNewsComprehensiveChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ShuozhouNewsComprehensiveChannel.png" group-title="其他频道",ShuozhouNewsComprehensiveChannel
-rtmp://124.167.237.85:9935/live/xwzh2_sb
+#EXTINF:-1 tvg-id="RTHKTV31" tvg-name="RTHKTV31" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/RTHKTV31.png" group-title="其他频道",RTHKTV31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV32" tvg-name="RTHKTV32" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/RTHKTV32.png" group-title="其他频道",RTHKTV32
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV33" tvg-name="RTHKTV33" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/RTHKTV33.png" group-title="其他频道",RTHKTV33
+https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
+#EXTINF:-1 tvg-id="SETNews" tvg-name="SETNews" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/SETNews.png" group-title="其他频道",SETNews
+http://seb.sason.top/sc/sllive_fhd.m3u8
+#EXTINF:-1 tvg-id="SJTV" tvg-name="SJTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/SJTV.png" group-title="其他频道",SJTV
+http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="SipingTV" tvg-name="SipingTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/SipingTV.png" group-title="其他频道",SipingTV
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+#EXTINF:-1 tvg-id="TDM-MacauSatellite" tvg-name="TDM-MacauSatellite" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TDM-MacauSatellite.png" group-title="其他频道",TDM-MacauSatellite
+https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMEntertainment" tvg-name="TDMEntertainment" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TDMEntertainment.png" group-title="其他频道",TDMEntertainment
+https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMInformation" tvg-name="TDMInformation" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TDMInformation.png" group-title="其他频道",TDMInformation
+https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMOuMun" tvg-name="TDMOuMun" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TDMOuMun.png" group-title="其他频道",TDMOuMun
+http://61.244.22.4/ch1/ch1.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMSports" tvg-name="TDMSports" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TDMSports.png" group-title="其他频道",TDMSports
+https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TTV" tvg-name="TTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TTV.png" group-title="其他频道",TTV
+http://162.19.247.76:22222/live/taishi/index.m3u8
+#EXTINF:-1 tvg-id="TTVNews" tvg-name="TTVNews" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TTVNews.png" group-title="其他频道",TTVNews
+https://live.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-id="TV2" tvg-name="TV2" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TV2.png" group-title="其他频道",TV2
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+#EXTINF:-1 tvg-id="TaiwanIndigenousTV" tvg-name="TaiwanIndigenousTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TaiwanIndigenousTV.png" group-title="其他频道",TaiwanIndigenousTV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="TechStorm" tvg-name="TechStorm" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TechStorm.png" group-title="其他频道",TechStorm
+https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-4330-9f41-382fcf94bba2)/index.m3u8
+#EXTINF:-1 tvg-id="Thrill" tvg-name="Thrill" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/Thrill.png" group-title="其他频道",Thrill
+https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
 #EXTINF:-1 tvg-id="TonghuaTV" tvg-name="TonghuaTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TonghuaTV.png" group-title="其他频道",TonghuaTV
 http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png" group-title="其他频道",ViuTV
+http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 tvg-id="VoATVChina" tvg-name="VoATVChina" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/VoATVChina.png" group-title="其他频道",VoATVChina
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+#EXTINF:-1 tvg-id="WCETVDigitalChannel31.8" tvg-name="WCETVDigitalChannel31.8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/WCETVDigitalChannel31.8.png" group-title="其他频道",WCETVDigitalChannel31.8
+https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
+#EXTINF:-1 tvg-id="WXTV" tvg-name="WXTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/WXTV.png" group-title="其他频道",WXTV
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-id="XuzhouEconomicLifeChannel" tvg-name="XuzhouEconomicLifeChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/XuzhouEconomicLifeChannel.png" group-title="其他频道",XuzhouEconomicLifeChannel
 http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221225947/index.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel" tvg-name="YichangSanxiaGeneralChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/YichangSanxiaGeneralChannel.png" group-title="其他频道",YichangSanxiaGeneralChannel
@@ -329,3 +469,5 @@ https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-id="YouManCartoonChannel" tvg-name="YouManCartoonChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/YouManCartoonChannel.png" group-title="其他频道",YouManCartoonChannel
 http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
+#EXTINF:-1 tvg-id="meWATCHLIVE1" tvg-name="meWATCHLIVE1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/meWATCHLIVE1.png" group-title="其他频道",meWATCHLIVE1
+https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
