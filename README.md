@@ -62,7 +62,7 @@ TVBox 填入后频道、节目单、台标一起出来。
      `CLOUDFLARE_ACCOUNT_ID`,Variables 加 `CF_PAGES_PROJECT=项目名`
      (先在 Cloudflare 建一个 Pages 项目)。
 3. Cloudflare Pages 项目 → Custom domains 绑 `tv.你的域名`。
-4. Actions 每天北京时间 00:05 自动构建、提交 `public/`、发布 Pages;
+4. Actions 每天北京时间 03:30 自动构建、提交 `public/`、发布 Pages;
    也可在 Actions 页手动 Run workflow 立即更新。
 
 不走 Pages 也可以:Actions 只负责构建提交,再用 Cloudflare 的 Git 集成
