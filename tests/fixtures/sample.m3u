@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CCTV10" group-title="央视",CCTV-10 科教高清
+https://example.com/cctv10.m3u8
+#EXTINF:-1 tvg-id="CCTV1" group-title="央视",央视一套
+https://example.com/cctv1.m3u8
+#EXTINF:-1 group-title="央视",CCTV5+ 体育赛事
+https://example.com/cctv5plus.m3u8
+#EXTINF:-1 group-title="央视",CCTV5 体育
+https://example.com/cctv5.m3u8
+#EXTINF:-1 group-title="央视",CCTV2 财经
+https://example.com/cctv2.m3u8
+#EXTINF:-1 group-title="卫视",浙江卫视高清
+https://example.com/zjws.m3u8
+#EXTINF:-1 group-title="卫视",湖南卫视
+https://example.com/hnws.m3u8
+#EXTINF:-1 group-title="地方",北京文艺
+https://example.com/bjwy.m3u8
+#EXTINF:-1 group-title="其他",某某购物广告台
+https://example.com/ad.m3u8
