@@ -1,0 +1,16 @@
+{
+  "sites": [],
+  "parses": [],
+  "lives": [
+    {
+      "name": "我的电视直播",
+      "type": 0,
+      "url": "https://iptv.466665.xyz/live.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "timeout": 20,
+      "epg": "https://iptv.466665.xyz/epg/{date}/{name}.json",
+      "logo": "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/{name}.png"
+    }
+  ]
+}
