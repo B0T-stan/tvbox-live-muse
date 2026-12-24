@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24 07:50:08 CST",
+  "updated_at": "2026-12-25 07:42:56 CST",
   "base_url": "https://iptv.466665.xyz",
-  "channels": 230,
-  "lines": 236,
+  "channels": 241,
+  "lines": 246,
   "categories": {
     "央视频道": 36,
     "卫视频道": 23,
@@ -23,17 +23,17 @@
     "甘肃": 2,
     "新疆": 4,
     "其他地区": 3,
-    "其他频道": 114
+    "其他频道": 125
   },
   "probe": {
     "enabled": true,
     "mode": "balanced",
-    "checked": 246,
-    "ok": 109
+    "checked": 257,
+    "ok": 120
   },
   "report": [
     "上游 iptv-org-cn: 165 条",
-    "上游 iptv-org-zho: 238 条",
+    "上游 iptv-org-zho: 249 条",
     "EPG epg-pw-cn 同步成功,覆盖 43 个频道"
   ],
   "urls": {

@@ -14,8 +14,6 @@ http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5%2B.png" group-title="央视频道",CCTV5+
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png" group-title="央视频道",CCTV6
-https://live.eac-news.com/CCTV/streams/cctv6.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV6.png" group-title="央视频道",CCTV6
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV7.png" group-title="央视频道",CCTV7
 http://74.91.26.218:82/live/cctv7hd.m3u8
@@ -249,6 +247,8 @@ http://play.kankanlive.com/live/1711956137852982.m3u8
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AnshunComprehensiveNewsChannel" tvg-name="AnshunComprehensiveNewsChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/AnshunComprehensiveNewsChannel.png" group-title="其他频道",AnshunComprehensiveNewsChannel
 https://hplayer1.juyun.tv/camera/154379194.m3u8
+#EXTINF:-1 tvg-id="ArirangTV" tvg-name="ArirangTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ArirangTV.png" group-title="其他频道",ArirangTV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel" tvg-name="BRTVKakuChildrensChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BRTVKakuChildrensChannel.png" group-title="其他频道",BRTVKakuChildrensChannel
 http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 tvg-id="BSTV" tvg-name="BSTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/BSTV.png" group-title="其他频道",BSTV
@@ -275,6 +275,8 @@ http://125.210.152.18:9090/live/FXZL_750.m3u8
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 #EXTINF:-1 tvg-id="CTSNews" tvg-name="CTSNews" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CTSNews.png" group-title="其他频道",CTSNews
 http://seb.sason.top/sc/hsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="CTiEntertainment" tvg-name="CTiEntertainment" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CTiEntertainment.png" group-title="其他频道",CTiEntertainment
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-id="CTiVariety" tvg-name="CTiVariety" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CTiVariety.png" group-title="其他频道",CTiVariety
 http://23.237.10.66:16372
 #EXTINF:-1 tvg-id="CelestialMovies" tvg-name="CelestialMovies" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CelestialMovies.png" group-title="其他频道",CelestialMovies
@@ -327,8 +329,12 @@ http://117.156.28.119/270000001111/1110000028/index.m3u8
 http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie" tvg-name="EBCForeignMovie" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/EBCForeignMovie.png" group-title="其他频道",EBCForeignMovie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="EBCMovie" tvg-name="EBCMovie" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/EBCMovie.png" group-title="其他频道",EBCMovie
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
 #EXTINF:-1 tvg-id="EBCNews" tvg-name="EBCNews" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/EBCNews.png" group-title="其他频道",EBCNews
 http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="EBCVariety" tvg-name="EBCVariety" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/EBCVariety.png" group-title="其他频道",EBCVariety
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 #EXTINF:-1 tvg-id="FTV" tvg-name="FTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/FTV.png" group-title="其他频道",FTV
 http://seb.sason.top/ptv/ftv.php?id=ms
 #EXTINF:-1 tvg-id="FTVOne" tvg-name="FTVOne" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/FTVOne.png" group-title="其他频道",FTVOne
@@ -453,8 +459,18 @@ https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-43
 https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
 #EXTINF:-1 tvg-id="TonghuaTV" tvg-name="TonghuaTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TonghuaTV.png" group-title="其他频道",TonghuaTV
 http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-id="VideolandDrama" tvg-name="VideolandDrama" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/VideolandDrama.png" group-title="其他频道",VideolandDrama
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+#EXTINF:-1 tvg-id="VideolandMaxTV" tvg-name="VideolandMaxTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/VideolandMaxTV.png" group-title="其他频道",VideolandMaxTV
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+#EXTINF:-1 tvg-id="VideolandMovie" tvg-name="VideolandMovie" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/VideolandMovie.png" group-title="其他频道",VideolandMovie
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+#EXTINF:-1 tvg-id="VideolandSports" tvg-name="VideolandSports" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/VideolandSports.png" group-title="其他频道",VideolandSports
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png" group-title="其他频道",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+#EXTINF:-1 tvg-id="ViuTVsix" tvg-name="ViuTVsix" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTVsix.png" group-title="其他频道",ViuTVsix
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
 #EXTINF:-1 tvg-id="VoATVChina" tvg-name="VoATVChina" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/VoATVChina.png" group-title="其他频道",VoATVChina
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 #EXTINF:-1 tvg-id="WCETVDigitalChannel31.8" tvg-name="WCETVDigitalChannel31.8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/WCETVDigitalChannel31.8.png" group-title="其他频道",WCETVDigitalChannel31.8
@@ -471,3 +487,7 @@ https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
 #EXTINF:-1 tvg-id="meWATCHLIVE1" tvg-name="meWATCHLIVE1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/meWATCHLIVE1.png" group-title="其他频道",meWATCHLIVE1
 https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
+#EXTINF:-1 tvg-id="nowBaoguMovies" tvg-name="nowBaoguMovies" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/nowBaoguMovies.png" group-title="其他频道",nowBaoguMovies
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+#EXTINF:-1 tvg-id="nowChineseDramaChannel" tvg-name="nowChineseDramaChannel" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/nowChineseDramaChannel.png" group-title="其他频道",nowChineseDramaChannel
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama

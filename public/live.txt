@@ -6,7 +6,6 @@ CCTV4,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist
 CCTV4,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 CCTV4,http://74.91.26.218:82/live/cctv4hd.m3u8
 CCTV5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
-CCTV6,https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 CCTV6,http://69.30.245.50/live/cctv6.m3u8
 CCTV7,http://74.91.26.218:82/live/cctv7hd.m3u8
 CCTV8,http://192.151.150.154/live/cctv8k.m3u8
@@ -143,6 +142,7 @@ ABNChina,https://mediaserver.abnvideos.com/streams/abnchina.m3u8
 AndoTV,http://play.kankanlive.com/live/1711956137852982.m3u8
 AngelTVChinese,https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
 AnshunComprehensiveNewsChannel,https://hplayer1.juyun.tv/camera/154379194.m3u8
+ArirangTV,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 BRTVKakuChildrensChannel,http://221.120.140.115:8000/play/a01f
 BSTV,http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
 BabyFirst,https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
@@ -156,6 +156,7 @@ CHCHomeTheater,http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/
 CNDFilmDiscoveryChannel,http://125.210.152.18:9090/live/FXZL_750.m3u8
 CNDFilmMiddleSchoolChannel,http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 CTSNews,http://seb.sason.top/sc/hsxw_fhd.m3u8
+CTiEntertainment,http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 CTiVariety,http://23.237.10.66:16372
 CelestialMovies,http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 Channel8,https://cdn.qd.je/163189/ch8
@@ -182,7 +183,9 @@ DragonTVInternational,https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-
 DunhuangTV,http://117.156.28.119/270000001111/1110000028/index.m3u8
 EBCFinancialNews,http://seb.sason.top/sc/dscjxw_fhd.m3u8
 EBCForeignMovie,http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+EBCMovie,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
 EBCNews,http://seb.sason.top/sc/dsxw_fhd.m3u8
+EBCVariety,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 FTV,http://seb.sason.top/ptv/ftv.php?id=ms
 FTVOne,http://seb.sason.top/ptv/ftv.php?id=dy
 FTVTaiwan,http://seb.sason.top/ptv/ftv.php?id=tw
@@ -245,7 +248,12 @@ TaiwanIndigenousTV,https://streamipcfapp.akamaized.net/live/_definst_/live_720/k
 TechStorm,https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-4330-9f41-382fcf94bba2)/index.m3u8
 Thrill,https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
 TonghuaTV,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+VideolandDrama,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+VideolandMaxTV,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+VideolandMovie,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+VideolandSports,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+ViuTVsix,http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
 VoATVChina,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 WCETVDigitalChannel31.8,https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
 WXTV,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
@@ -254,3 +262,5 @@ YichangSanxiaGeneralChannel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 YichangSanxiaTravel&LifeChannel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 YouManCartoonChannel,http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
 meWATCHLIVE1,https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
+nowBaoguMovies,http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+nowChineseDramaChannel,http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
