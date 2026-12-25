@@ -411,6 +411,9 @@
   "CTiVariety": [
     "http://23.237.10.66:16372"
   ],
+  "CelestialClassicMovies": [
+    "http://70.39.201.210/gatt/?id=gat%3A%3Acccm"
+  ],
   "CelestialMovies": [
     "http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8"
   ],

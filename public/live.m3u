@@ -279,6 +279,8 @@ http://seb.sason.top/sc/hsxw_fhd.m3u8
 http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-id="CTiVariety" tvg-name="CTiVariety" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CTiVariety.png" group-title="其他频道",CTiVariety
 http://23.237.10.66:16372
+#EXTINF:-1 tvg-id="CelestialClassicMovies" tvg-name="CelestialClassicMovies" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CelestialClassicMovies.png" group-title="其他频道",CelestialClassicMovies
+http://70.39.201.210/gatt/?id=gat%3A%3Acccm
 #EXTINF:-1 tvg-id="CelestialMovies" tvg-name="CelestialMovies" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CelestialMovies.png" group-title="其他频道",CelestialMovies
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8" tvg-name="Channel8" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/Channel8.png" group-title="其他频道",Channel8

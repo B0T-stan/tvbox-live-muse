@@ -158,6 +158,7 @@ CNDFilmMiddleSchoolChannel,http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E
 CTSNews,http://seb.sason.top/sc/hsxw_fhd.m3u8
 CTiEntertainment,http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 CTiVariety,http://23.237.10.66:16372
+CelestialClassicMovies,http://70.39.201.210/gatt/?id=gat%3A%3Acccm
 CelestialMovies,http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 Channel8,https://cdn.qd.je/163189/ch8
 ChannelU,https://cdn.qd.je/163189/chu
