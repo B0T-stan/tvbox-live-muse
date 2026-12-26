@@ -199,7 +199,7 @@
     "https://srs.iybtv.cn/video/YBTV11/index.m3u8"
   ],
   "HarbinComprehensiveNewsChannel": [
-    "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594"
+    "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8"
   ],
   "HarbinMovieChannel": [
     "http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8"
@@ -336,9 +336,6 @@
   "XinjiangTV3": [
     "http://110.153.180.106:55555/out_2/index.m3u8"
   ],
-  "XinjiangTV5": [
-    "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
-  ],
   "XinjiangTV8": [
     "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1"
   ],
@@ -406,13 +403,13 @@
     "http://seb.sason.top/sc/hsxw_fhd.m3u8"
   ],
   "CTiEntertainment": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule"
+    "http://70.39.201.210/gatt?id=gat%3A%3Acti-yule"
   ],
   "CTiVariety": [
     "http://23.237.10.66:16372"
   ],
   "CelestialClassicMovies": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Acccm"
+    "http://70.39.201.210/gatt?id=gat%3A%3Acccm"
   ],
   "CelestialMovies": [
     "http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8"
@@ -490,13 +487,13 @@
     "http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv"
   ],
   "EBCMovie": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie"
+    "http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie"
   ],
   "EBCNews": [
     "http://seb.sason.top/sc/dsxw_fhd.m3u8"
   ],
   "EBCVariety": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro"
+    "http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro"
   ],
   "FTV": [
     "http://seb.sason.top/ptv/ftv.php?id=ms"
@@ -683,22 +680,22 @@
     "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8"
   ],
   "VideolandDrama": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama"
+    "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama"
   ],
   "VideolandMaxTV": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule"
+    "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule"
   ],
   "VideolandMovie": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie"
+    "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie"
   ],
   "VideolandSports": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport"
+    "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport"
   ],
   "ViuTV": [
     "http://php.jdshipin.com/TVOD/iptv.php?id=viutv"
   ],
   "ViuTVsix": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6"
+    "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6"
   ],
   "VoATVChina": [
     "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8"
@@ -725,9 +722,9 @@
     "https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd"
   ],
   "nowBaoguMovies": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y"
+    "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y"
   ],
   "nowChineseDramaChannel": [
-    "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama"
+    "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama"
   ]
 }
